@@ -27,21 +27,25 @@ BTC War is free to use and requires no account. Market data is informational and
 **BTC price page:** https://btcwar.net/btc-price
 
 
-## Six live battlefields
+## Seven live battlefields
 
+Choose BTC, ETH, BNB, SOL, XRP, TRX, DOGE, ZEC or ADA against USDT. Each market works in all seven scenes, for 63 combinations.
+
+[![Red and green ships crossing Emerald Strait](https://btcwar.net/seo-scenes/naval.webp)](https://btcwar.net/?market=BTC&scene=naval)
+
+**Naval War** · [Watch a 16-second recording](https://btcwar.net/watch/bitcoin-naval-battle) · [Open the live BTC fleet battle](https://btcwar.net/?market=BTC&scene=naval)
+
+The green BUY and red SELL fleets reflect activity on Binance Spot. Ship damage, sinkings and reinforcements are simulated. A sinking does not signal a liquidation.
 
 | BTC War | Voxel Siege |
 | --- | --- |
-| ![Live crypto order flow rendered as the BTC War battlefield](assets/screenshots/modern.webp) | ![Voxel Siege with block soldiers, archers, dinosaurs and faction yurts](assets/screenshots/voxel.webp) |
+| [![Mountain road battlefield](https://btcwar.net/seo-scenes/modern.webp)](https://btcwar.net/?market=BTC&scene=modern) | [![Voxel fighters in a mountain pass](https://btcwar.net/seo-scenes/voxel.webp)](https://btcwar.net/?market=BTC&scene=voxel) |
 | Arcane War | Medieval Siege |
-| ![Arcane War with swordsmen, mages, crystal magic and opposing castles](assets/screenshots/fantasy.webp) | ![Medieval Siege with infantry, archers, cavalry, catapults and fortresses](assets/screenshots/siege.webp) |
+| [![Spellcasters on a moonlit coast](https://btcwar.net/seo-scenes/fantasy.webp)](https://btcwar.net/?market=BTC&scene=fantasy) | [![Armies crossing the highlands](https://btcwar.net/seo-scenes/siege.webp)](https://btcwar.net/?market=BTC&scene=siege) |
 | Space War | Champion Duel |
-| ![Space War with bright fleets, planets, shielded bases, lasers and missiles](assets/screenshots/space.webp) | ![Champion Duel with BUY and SELL fighters, health bars, combos and finishers](assets/screenshots/duel.webp) |
+| [![Fleets in a nebula](https://btcwar.net/seo-scenes/space.webp)](https://btcwar.net/?market=BTC&scene=space) | [![Two champions at Shibuya Crossing](https://btcwar.net/seo-scenes/duel.webp)](https://btcwar.net/?market=BTC&scene=duel) |
 
-Each scene reads the same live market pressure through a different combat language. The currency selector supports BTC, ETH, BNB, SOL, XRP, TRON, DOGE, ZEC, and ADA against USDT.
-
-[See how live order flow drives all six battlefields](https://vibewhip.github.io/btc-war/crypto-order-flow-six-3d-battlefields/).
-
+[Download the seven-scene preview and media kit](https://btcwar.net/media-kit).
 
 ## BTC market guides
 
